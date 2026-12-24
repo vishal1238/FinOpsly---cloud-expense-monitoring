@@ -38,7 +38,7 @@ export default function Sidebar({ activePage, onSelect, open, onClose }) {
             </div>
             <div>
               <span className="font-bold text-base tracking-tight block leading-tight">
-                CloudCost Watch
+                FinOpsly
               </span>
               <span className="text-[11px] text-slate-400">FinOps Dashboard</span>
             </div>
@@ -77,7 +77,7 @@ export default function Sidebar({ activePage, onSelect, open, onClose }) {
         </nav>
 
         <div className="px-4 py-4 border-t border-slate-800 text-xs text-slate-400">
-          <p className="font-medium text-slate-300">CloudCost Watch v1.0</p>
+          <p className="font-medium text-slate-300">FinOpsly v1.0</p>
           <p className="mt-0.5">MERN + Redis + Groq + AWS</p>
         </div>
       </aside>

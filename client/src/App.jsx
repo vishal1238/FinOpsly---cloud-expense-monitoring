@@ -27,7 +27,7 @@ export default function App() {
       setError(
         err.response?.data?.message ||
           err.message ||
-          'Unable to connect to CloudCost Watch API.'
+          'Unable to connect to FinOpsly API.'
       );
     } finally {
       setLoading(false);

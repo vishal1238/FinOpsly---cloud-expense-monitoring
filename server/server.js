@@ -27,7 +27,7 @@ export function createApp() {
 
     res.json({
       status: 'ok',
-      service: 'cloudcost-watch-api',
+      service: 'finopsly-api',
       database: isDBConnected() ? 'connected' : 'in-memory-fallback',
       mode: awsConfigured ? 'aws' : 'demo',
       timestamp: new Date().toISOString(),
@@ -58,7 +58,7 @@ if (isMainModule) {
       await ensureDemoDataSeeded();
     }
     app.listen(PORT, () => {
-      console.log(`[Server] CloudCost Watch API running on http://localhost:${PORT}`);
+      console.log(`[Server] FinOpsly API running on http://localhost:${PORT}`);
     });
   });
 }

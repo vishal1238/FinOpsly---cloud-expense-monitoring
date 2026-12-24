@@ -1,4 +1,4 @@
-# CloudCost Watch (FinOpsly Watch)
+# FinOpsly
 
 A clean, full-stack MERN cloud expense monitoring dashboard that helps teams monitor AWS spending, track monthly budgets, detect cost anomalies, export billing records, and generate grounded AI cost insights via Groq.
 

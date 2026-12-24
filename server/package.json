@@ -1,7 +1,7 @@
 {
-  "name": "cloudcost-watch-server",
+  "name": "finopsly-server",
   "version": "1.0.0",
-  "description": "Backend API for CloudCost Watch (FinOpsly Watch)",
+  "description": "Backend API for FinOpsly",
   "main": "server.js",
   "type": "module",
   "scripts": {

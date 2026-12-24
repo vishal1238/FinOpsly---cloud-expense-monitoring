@@ -33,7 +33,7 @@ export default function TopBar({
         </button>
         <div>
           <h1 className="text-lg sm:text-xl font-bold text-slate-900">
-            {PAGE_TITLES[activePage] || 'CloudCost Watch'}
+            {PAGE_TITLES[activePage] || 'FinOpsly'}
           </h1>
           <div className="flex items-center gap-2 mt-0.5">
             <span
