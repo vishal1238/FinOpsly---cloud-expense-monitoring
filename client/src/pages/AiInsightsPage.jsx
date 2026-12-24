@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Sparkles, Lightbulb, AlertTriangle, Loader2 } from 'lucide-react';
+import MarkdownContent from '../components/MarkdownContent';
 import {
   analyzeCostsAI,
   fetchRecommendationsAI,
@@ -36,11 +37,11 @@ function InsightCard({ title, description, icon: Icon, buttonLabel, onRun, loadi
       )}
 
       {result && (
-        <div className="bg-slate-50 border border-slate-200 rounded-lg p-4 text-sm text-slate-800 whitespace-pre-wrap leading-relaxed">
-          <div className="text-[11px] uppercase tracking-wider text-slate-400 mb-2">
+        <div className="bg-slate-50 border border-slate-200 rounded-lg p-4">
+          <div className="text-[11px] uppercase tracking-wider text-slate-400 mb-3">
             Model: {result.model} • Source: {result.source}
           </div>
-          {result.text}
+          <MarkdownContent text={result.text} />
         </div>
       )}
     </div>

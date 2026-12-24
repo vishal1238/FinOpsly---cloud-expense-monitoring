@@ -22,7 +22,8 @@ CRITICAL RULES:
 1. Only cite numbers, dollar amounts, percentages, dates, and service names that appear verbatim in the JSON data provided by the user.
 2. NEVER invent billing amounts, resource utilization percentages (e.g., CPU/memory %), root causes you cannot verify, or guaranteed dollar savings.
 3. If data is insufficient to determine a root cause, clearly state what would need to be inspected in AWS (e.g., EC2 instance types, S3 lifecycle rules) without fabricating metrics.
-4. Keep responses concise, structured, and actionable.`;
+4. Keep responses concise, structured, and actionable.
+5. Format responses in clean Markdown (headings, bullet points, and concise tables). Never output raw HTML tags such as <br>.`;
 
 async function callGroq(systemPrompt, userPayload) {
   const groq = getGroqClient();
@@ -32,7 +33,7 @@ async function callGroq(systemPrompt, userPayload) {
     const completion = await groq.chat.completions.create({
       model,
       temperature: 0.2,
-      max_tokens: 700,
+      max_tokens: 1800,
       messages: [
         { role: 'system', content: systemPrompt },
         { role: 'user', content: JSON.stringify(userPayload, null, 2) },
