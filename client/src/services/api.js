@@ -1,7 +1,14 @@
 import axios from 'axios';
 
+const rawApiBase = (import.meta.env.VITE_API_URL || '').trim().replace(/\/+$/, '');
+const apiBaseUrl = rawApiBase
+  ? rawApiBase.endsWith('/api')
+    ? rawApiBase
+    : `${rawApiBase}/api`
+  : '/api';
+
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: apiBaseUrl,
   timeout: 20000,
 });
 
@@ -31,7 +38,7 @@ export async function fetchCostServices(params = {}) {
 
 export function getExportCsvUrl(params = {}) {
   const search = new URLSearchParams({ ...params, format: 'csv' });
-  return `/api/costs?${search.toString()}`;
+  return `${apiBaseUrl}/costs?${search.toString()}`;
 }
 
 export async function invalidateCostCache() {
