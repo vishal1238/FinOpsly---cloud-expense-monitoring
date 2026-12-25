@@ -251,7 +251,7 @@ Open http://localhost:5173. Without AWS credentials, the app starts in Demo Mode
 <div align="center">
   <h3>📊 Overview</h3>
   <p>Spending KPIs, daily trends, service breakdown, alerts</p>
-  <img src="screenshots/dashboard.png" alt="Overview screen" width="850">
+  <img src="screenshorts/Overview.png" alt="Overview screen" width="850">
 </div>
 
 <br>
@@ -259,7 +259,7 @@ Open http://localhost:5173. Without AWS credentials, the app starts in Demo Mode
 <div align="center">
   <h3>🔍 Cost Analysis</h3>
   <p>Date and service filters, detailed costs, CSV export</p>
-  <img src="screenshots/cost-analysis.png" alt="Cost Analysis screen" width="850">
+  <img src="screenshorts/Cost-Analysis.png" alt="Cost Analysis screen" width="850">
 </div>
 
 <br>
@@ -267,7 +267,7 @@ Open http://localhost:5173. Without AWS credentials, the app starts in Demo Mode
 <div align="center">
   <h3>💰 Budgets</h3>
   <p>Create, edit, delete, and monitor budgets</p>
-  <img src="screenshots/budgets.png" alt="Budgets screen" width="850">
+  <img src="screenshorts/Budgets.png" alt="Budgets screen" width="850">
 </div>
 
 <br>
@@ -275,7 +275,7 @@ Open http://localhost:5173. Without AWS credentials, the app starts in Demo Mode
 <div align="center">
   <h3>🤖 AI Insights</h3>
   <p>Spending analysis and optimization suggestions</p>
-  <img src="screenshots/ai-insights.png" alt="AI Insights screen" width="850">
+  <img src="screenshorts/Ai_insights.png" alt="AI Insights screen" width="850">
 </div>
 
 <br>
@@ -283,7 +283,7 @@ Open http://localhost:5173. Without AWS credentials, the app starts in Demo Mode
 <div align="center">
   <h3>⚙️ Settings</h3>
   <p>Integration status and configuration</p>
-  <img src="screenshots/settings.png" alt="Settings screen" width="850">
+  <img src="screenshorts/settings.png" alt="Settings screen" width="850">
 </div>
 
 <br>
